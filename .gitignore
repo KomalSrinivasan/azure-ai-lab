@@ -1,0 +1,10 @@
+.env
+.env.*
+.azure/
+.claude/settings.local.json
+__pycache__/
+.venv/
+*.pyc
+node_modules/
+.DS_Store
+results/raw/
